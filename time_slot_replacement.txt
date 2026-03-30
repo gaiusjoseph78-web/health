@@ -1,0 +1,29 @@
+                        Row(
+                          children: [
+                            Icon(Icons.access_time_rounded, 
+                                size: 20, 
+                                color: Colors.teal.shade700),
+                            const SizedBox(width: 8),
+                            const Text(
+                              "Available Time Slots *",
+                              style: TextStyle(
+                                fontSize: 16,
+                                fontWeight: FontWeight.bold,
+                                color: Color(0xFF1E293B),
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 12),
+                        
+                        // Time Slot Selector Widget
+                        TimeSlotSelector(
+                          selectedSlot: _selectedTimeSlot,
+                          availableSlots: _availableTimeSlots,
+                          isLoading: _isLoadingSlots,
+                          onSlotSelected: (slot) {
+                            setState(() {
+                              _selectedTimeSlot = slot;
+                            });
+                          },
+                        ),

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125434325868",
+    "project_id": "health-connect-9b4bf",
+    "storage_bucket": "health-connect-9b4bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125434325868:android:db749e3cbb7ff6b7aca149",
+        "android_client_info": {
+          "package_name": "com.example.health_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLR3oP9DW6O0OHwi2uNy1epV8vfSCPV3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
